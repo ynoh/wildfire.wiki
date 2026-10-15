@@ -1,0 +1,2 @@
+The data is managed by Esri, 
+Esri ArcGIS is the world’s leading family of Geographic Information System (GIS) software, developed and maintained by Esri (Environmental Systems Research Institute). It allows organizations and individuals to create, manage, analyze, map, and share spatial and geographic data.
